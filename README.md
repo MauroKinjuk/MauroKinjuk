@@ -28,7 +28,6 @@ Fuera del teclado: compito en carreras de MTB.
 | **[Amigo Invisible](https://github.com/MauroKinjuk/amigo-invisible)** | Aplicación web para organizar sorteos de amigo invisible, con links de invitación, listas de deseos y panel del organizador. También está [disponible en Cloudflare](https://amigo-invisible.llegar-app.workers.dev). | TypeScript, Cloudflare Workers, D1, Vite, Vitest |
 | **[gopro-dashboard-overlay](https://github.com/MauroKinjuk/gopro-dashboard-overlay)** | Versión propia de una herramienta open source para generar overlays de telemetría sobre videos GoPro o archivos GPX/FIT. Incluye zonas de potencia, perfil para CapCut y animación de mapas. | Python, telemetría, procesamiento de video |
 | **[1Password CLI Export](https://github.com/MauroKinjuk/1Password-CLI-Export)** | Exporta vaults completos de 1Password a CSV/JSON compatible con Bitwarden para migraciones o backups estructurados. | Python, 1Password CLI |
-| **[Carpincho43](https://github.com/MauroKinjuk/Juego-En-Python)** | Juego retro desarrollado como trabajo práctico de Seminario de Lenguajes. | Python, Pygame |
 
 ## Stack principal
 
